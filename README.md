@@ -1,0 +1,1 @@
+UART_mod is a amaranth module. UART_wrap is a migen wrapper to integrate it to litex soc. Wrapper is moved to other file to ease import rules, if manage correctly wrapper can be inside the module file. Integration to SoC done directly by replacing serial uart in standard litex's soc definition (soc.py).
